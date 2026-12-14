@@ -1,0 +1,16 @@
+# Datos financieros reales: nunca al repositorio
+*.csv
+*.pdf
+*.pkl
+*.xlsx
+*.xls
+*.txt
+*.html
+
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+
+# Credenciales
+.env
